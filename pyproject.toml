@@ -35,15 +35,12 @@ dev = [
 ]
 viz = ["matplotlib>=3.7.0"]
 notebooks = ["matplotlib>=3.7.0", "seaborn>=0.12.0", "jupyter>=1.0.0"]
-all = [
-    "minibayes[viz]",
-    "minibayes[dev]",
-]
+all = ["minibayes[viz]", "minibayes[dev]"]
 
 [project.urls]
-Homepage = "https://github.com/theoradusz/minibayes"
-Repository = "https://github.com/theoradusz/minibayes.git"
-Issues = "https://github.com/theoradusz/minibayes/issues"
+Homepage = "https://github.com/wotacorp/minibayes"
+Repository = "https://github.com/wotacorp/minibayes.git"
+Issues = "https://github.com/wotacorp/minibayes/issues"
 
 # Optional: CLI entry points
 # [project.scripts]
@@ -114,7 +111,10 @@ ignore = [
 known-first-party = ["minibayes"]
 
 [tool.ruff.lint.per-file-ignores]
-"tests/*" = ["S101", "N806"] # allow assert and uppercase math variables (L, R, J) in tests
+"tests/*" = [
+    "S101",
+    "N806",
+] # allow assert and uppercase math variables (L, R, J) in tests
 
 [tool.ruff.format]
 quote-style = "double"
